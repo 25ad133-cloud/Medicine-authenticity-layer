@@ -1,4 +1,4 @@
-------Medicine Authenticity Layer-----
+------Medicine Authenticity Layer------
 
 A tamper-proof verification layer for medicines, built for DeFy'27.
 Team: TheThinkers  [Sugan S,Buvana V, Lingesh Kumar S, Madhana Sri S,Vijayadharshini S]
