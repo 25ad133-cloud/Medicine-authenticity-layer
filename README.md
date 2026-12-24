@@ -1,7 +1,7 @@
 # PackProof: Medicine Authenticity Layer
 
 A tamper-proof verification layer for medicines, built for DeFy'27.
-Team: TheThinkers  [SUGAN S,BUVANA V,MADHANA SRI S,LINGESH KUMAR S,VIJAYADHARSHINI S]
+Team: TheThinkers  [SUGAN S, BUVANA V, MADHANA SRI S, LINGESH KUMAR S, VIJAYADHARSHINI S]
 
 ## The problem
 Fake and copied medicines reach patients. India now puts QR codes on many medicines, but a printed code can be copied onto a fake pack, and today's records sit with a few owners who can edit them.
