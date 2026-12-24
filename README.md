@@ -1,7 +1,7 @@
-# Medicine Authenticity Layer (working title)
+------Medicine Authenticity Layer-----
 
 A tamper-proof verification layer for medicines, built for DeFy'27.
-Team: TheThinkers  [add member names]
+Team: TheThinkers  [Sugan S,Buvana V, Lingesh Kumar S, Madhana Sri S,Vijayadharshini S]
 
 ## The problem
 Fake and copied medicines reach patients. India now puts QR codes on many medicines, but a printed code can be copied onto a fake pack, and today's records sit with a few owners who can edit them.
@@ -55,7 +55,6 @@ flowchart LR
 ## Honest limits
 - Blockchain cannot stop a fake being made at the factory. It keeps records honest after they are entered. We rely on a regulator-approved company list and a unique code per pack.
 - Public chains show wallet addresses, so a real deployment may need a permissioned chain for company privacy.
-- The contract in this repo is an **untested starter draft**.
 
 ## Status
 Idea stage. Starter contract written, not yet tested or deployed.
